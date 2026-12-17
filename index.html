@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07110f" />
+    <meta name="description" content="Marouane Touzani — full-stack web developer building modern, useful web applications." />
+    <title>Marouane Touzani | Full-Stack Developer</title>
+    <link rel="preload" as="image" href="Images/heroImageForPortfolio.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__image" aria-hidden="true"></div>
+        <div class="hero__shade" aria-hidden="true"></div>
+
+        <header class="site-header">
+          <a class="brand" href="#home" aria-label="MarouaneTzn home">Marouane<span>Tzn</span><i>.</i></a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+            <span></span><span></span>
+          </button>
+          <nav class="nav" id="primary-nav" aria-label="Main navigation">
+            <a class="nav__link nav__link--active" href="#home" aria-current="page">Home</a>
+            <a class="nav__link" href="#about">About</a>
+            <a class="nav__link" href="#skills">Skills</a>
+            <a class="nav__link" href="#projects">Projects</a>
+            <a class="nav__link" href="#journey">Journey</a>
+            <a class="nav__link" href="#contact">Contact</a>
+            <a class="nav__cta" href="#contact">Let’s Talk <span aria-hidden="true">↗</span></a>
+          </nav>
+        </header>
+
+        <div class="intro-pill-stage">
+          <div class="intro-pill" aria-label="My name is Marouane Touzani, I'm full-stack web developer.">
+            <span class="intro-pill__dot" aria-hidden="true"></span>
+            <span>My name is <strong>Marouane Touzani</strong>, I’m full-stack web developer.</span>
+            <span class="intro-pill__spark" aria-hidden="true">✦</span>
+            <span class="intro-pill__effects" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Full-stack developer</p>
+          <h1 id="hero-title">Hi, I’m<br /><span>Marouane.</span></h1>
+          <p class="hero-copy__description">I build modern and useful web applications, from idea to production.</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="#projects">See My Work <span aria-hidden="true">↗</span></a>
+            <a class="button button--quiet" href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#about"><span class="scroll-cue__line" aria-hidden="true"></span><span>Scroll to explore</span></a>
+        <p class="hero-index" aria-hidden="true">01 <span>/</span> 06</p>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__glow" aria-hidden="true"></div>
+        <div class="about__inner">
+          <div class="about__heading">
+            <p class="section-kicker"><span></span> A little about me</p>
+            <p class="about__index">02 <span>—</span> About</p>
+          </div>
+          <article class="about__card">
+            <div class="about__copy">
+              <p class="about__overline">The person behind the code</p>
+              <h2 id="about-title">Curious by nature.<br /><span>Builder by choice.</span></h2>
+              <p class="about__description">I’m Marouane, a full-stack web development student who enjoys turning ideas into useful web applications. I like working across the whole process, from shaping the experience to building the functionality behind it.</p>
+              <p class="about__description">I care about the details that make a product clear, dependable, and satisfying to use. Every project is a chance to learn, experiment, and make something better.</p>
+            </div>
+            <aside class="about__note" aria-label="What guides my work">
+              <span class="about__note-icon" aria-hidden="true">✳</span>
+              <p class="about__note-label">What guides my work</p>
+              <ul>
+                <li><span>01</span> Learn by building</li>
+                <li><span>02</span> Design with purpose</li>
+                <li><span>03</span> Keep improving</li>
+              </ul>
+              <p class="about__note-foot"><span></span> Always growing, one project at a time</p>
+            </aside>
+          </article>
+          <p class="about__scroll-hint"><span aria-hidden="true">↓</span> Keep exploring</p>
+        </div>
+      </section>
+
+      <section class="skills" id="skills" aria-labelledby="skills-title">
+        <div class="skills__inner">
+          <div class="skills__intro">
+            <p class="section-kicker"><span></span> Skills &amp; practice</p>
+            <h2 id="skills-title">Growing through<br /><span>the work.</span></h2>
+            <p>I’m building my full-stack skills by working through the whole process: shaping responsive interfaces, adding useful interactions, and connecting applications to real data.</p>
+            <div class="skills__motto" aria-hidden="true"><span>BUILD</span><i></i><span>LEARN</span><i></i><span>REPEAT</span></div>
+            <div class="skills__toolkit" aria-label="Current tools and technologies">
+              <p>Current toolkit</p>
+              <div class="skills__chips"><span>JavaScript</span><span>HTML</span><span>CSS</span><span>PHP</span><span>React</span><span>Tailwind CSS</span><span>SQL</span><span>APIs</span><span>Git</span><span>GitHub</span><span>Jira</span><span>Notion</span></div>
+            </div>
+          </div>
+          <div class="skills__list">
+            <article class="skill-row"><span class="skill-row__number">01</span><div><h3>Responsive interfaces</h3><p>Turning a visual direction or mockup into a clear, adaptable web experience.</p><span class="skill-row__proof">Atlas Dev Days · Taawon</span></div><span class="skill-row__mark" aria-hidden="true">↗</span></article>
+            <article class="skill-row"><span class="skill-row__number">02</span><div><h3>Interactive experiences</h3><p>Adding the behaviors and dynamic features that make an interface useful.</p><span class="skill-row__proof">Karni · Daret · Book management</span></div><span class="skill-row__mark" aria-hidden="true">↗</span></article>
+            <article class="skill-row"><span class="skill-row__number">03</span><div><h3>External data &amp; services</h3><p>Connecting web applications with information and services outside the app.</p><span class="skill-row__proof">FloraDesk · Mizan</span></div><span class="skill-row__mark" aria-hidden="true">↗</span></article>
+            <article class="skill-row"><span class="skill-row__number">04</span><div><h3>Modular problem-solving</h3><p>Breaking a project into focused parts that are easier to build and improve.</p><span class="skill-row__proof">Book management · Mizan</span></div><span class="skill-row__mark" aria-hidden="true">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <div class="projects__inner">
+          <div class="projects__heading">
+            <div>
+              <p class="section-kicker"><span></span> Selected work</p>
+              <h2 id="projects-title">Projects with a purpose<span>.</span></h2>
+              <p class="projects__intro">A selection of things I’ve built while learning, experimenting, and solving real problems.</p>
+            </div>
+            <p class="projects__count"><strong>08</strong><span>projects<br />and counting</span></p>
+          </div>
+
+          <div class="projects__grid">
+            <article class="project-card project-card--flora">
+              <div class="project-card__art" aria-hidden="true"><span class="project-card__art-label">FLORADESK <span>01 / 08</span></span><span class="project-card__monogram">FD</span><span class="project-card__orbit"></span><span class="project-card__art-note">NURSERY · WEATHER · DATA</span></div>
+              <div class="project-card__body"><p class="project-card__type">External data <span>Individual</span></p><h3 lang="fr">FloraDesk — Gestion de Pépinière &amp; Météo Agricole</h3><p class="project-card__description">A nursery management app connected to external services and agricultural weather data.</p><button class="project-card__link" type="button" disabled aria-label="FloraDesk website link will be added later">View project <span aria-hidden="true">↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card--mizan-part">
+              <div class="project-card__art" aria-hidden="true"><span class="project-card__art-label">MIZAN · PART II <span>02 / 08</span></span><span class="project-card__monogram">M2</span><span class="project-card__orbit"></span><span class="project-card__art-note">CONNECTED SERVICES</span></div>
+              <div class="project-card__body"><p class="project-card__type">External data <span>Individual</span></p><h3 lang="fr">Mizan — Part II</h3><p class="project-card__description">A follow-up project exploring how a web application can connect with external services and data.</p><button class="project-card__link" type="button" disabled aria-label="Mizan Part II project link will be added later">View project <span aria-hidden="true">↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card--mizan-gold">
+              <div class="project-card__art" aria-hidden="true"><span class="project-card__art-label">MIZAN · GOLD <span>03 / 08</span></span><span class="project-card__monogram">Au</span><span class="project-card__orbit"></span><span class="project-card__art-note">LIVE MARKET OVERVIEW</span></div>
+              <div class="project-card__body"><p class="project-card__type">Dashboard <span>Individual</span></p><h3 lang="fr">Mizan — Tableau de bord des cours de l’or</h3><p class="project-card__description">A gold price dashboard built around external data and a clear market overview.</p><button class="project-card__link" type="button" disabled aria-label="Mizan gold dashboard link will be added later">View project <span aria-hidden="true">↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card--karni">
+              <div class="project-card__art" aria-hidden="true"><span class="project-card__art-label">KARNI <span>04 / 08</span></span><span class="project-card__monogram">K.</span><span class="project-card__orbit"></span><span class="project-card__art-note">A SIMPLE CREDIT LEDGER</span></div>
+              <div class="project-card__body"><p class="project-card__type">Interactive web app <span>Team project</span></p><h3 lang="fr">Karni — le carnet de crédit de l'épicerie</h3><p class="project-card__description">A digital credit ledger concept for a local grocery shop, developed as a group project.</p><button class="project-card__link" type="button" disabled aria-label="Karni project link will be added later">View project <span aria-hidden="true">↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card--books">
+              <div class="project-card__art" aria-hidden="true"><span class="project-card__art-label">BOOKSHELF.JS <span>05 / 08</span></span><span class="project-card__monogram">JS</span><span class="project-card__orbit"></span><span class="project-card__art-note">MODULAR BOOK MANAGEMENT</span></div>
+              <div class="project-card__body"><p class="project-card__type">JavaScript <span>Individual</span></p><h3 lang="fr">Gestion de livres modulaire avec JavaScript</h3><p class="project-card__description">A modular book management interface focused on dynamic interactions and useful features.</p><button class="project-card__link" type="button" disabled aria-label="Book management project link will be added later">View project <span aria-hidden="true">↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card--daret">
+              <div class="project-card__art" aria-hidden="true"><span class="project-card__art-label">DARET <span>06 / 08</span></span><span class="project-card__monogram">D.</span><span class="project-card__orbit"></span><span class="project-card__art-note">SAVINGS CIRCLE SIMULATOR</span></div>
+              <div class="project-card__body"><p class="project-card__type">Interactive web app <span>Individual</span></p><h3 lang="fr">Daret — le simulateur de cercle d'épargne</h3><p class="project-card__description">A dynamic interface that helps explore how a rotating savings circle works.</p><button class="project-card__link" type="button" disabled aria-label="Daret project link will be added later">View project <span aria-hidden="true">↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card--taawon">
+              <div class="project-card__art" aria-hidden="true"><span class="project-card__art-label">TAAWON <span>07 / 08</span></span><span class="project-card__monogram">T.</span><span class="project-card__orbit"></span><span class="project-card__art-note">MADE BY COOPERATIVES</span></div>
+              <div class="project-card__body"><p class="project-card__type">Responsive UI <span>Team project</span></p><h3 lang="fr">Taawon — la vitrine des coopératives artisanales</h3><p class="project-card__description">A modern, responsive storefront concept for showcasing artisan cooperatives.</p><button class="project-card__link" type="button" disabled aria-label="Taawon project link will be added later">View project <span aria-hidden="true">↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card--atlas">
+              <div class="project-card__art" aria-hidden="true"><span class="project-card__art-label">ATLAS DEV DAYS <span>08 / 08</span></span><span class="project-card__monogram">AD</span><span class="project-card__orbit"></span><span class="project-card__art-note">BUILT FROM A MOCKUP</span></div>
+              <div class="project-card__body"><p class="project-card__type">Responsive UI <span>Individual</span></p><h3>Atlas Dev Days</h3><p class="project-card__description">A responsive web interface built from a design mockup.</p><button class="project-card__link" type="button" disabled aria-label="Atlas Dev Days project link will be added later">View project <span aria-hidden="true">↗</span></button></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="journey" id="journey" aria-labelledby="journey-title">
+        <div class="journey__inner">
+          <div class="journey__heading">
+            <p class="section-kicker"><span></span> My journey</p>
+            <h2 id="journey-title">One project at a time.</h2>
+            <p>Each new brief has helped me stretch a little further and connect more pieces of the development process.</p>
+          </div>
+          <div class="journey__timeline">
+            <article class="journey-step">
+              <span class="journey-step__number">01</span><span class="journey-step__node" aria-hidden="true"></span>
+              <div><p class="journey-step__eyebrow">Start with the experience</p><h3>Shape the interface</h3><p>Learning to translate a design into a responsive experience with a clear visual hierarchy.</p><a href="#projects">Atlas Dev Days <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="journey-step">
+              <span class="journey-step__number">02</span><span class="journey-step__node" aria-hidden="true"></span>
+              <div><p class="journey-step__eyebrow">Make it interactive</p><h3>Bring ideas to life</h3><p>Building the dynamic behavior behind useful tools, from small interactions to complete flows.</p><a href="#projects">Karni · Daret · Book management <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="journey-step">
+              <span class="journey-step__number">03</span><span class="journey-step__node" aria-hidden="true"></span>
+              <div><p class="journey-step__eyebrow">Connect beyond the page</p><h3>Work with real data</h3><p>Exploring how external services and data can make a web application more useful.</p><a href="#projects">FloraDesk · Mizan <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact__inner">
+          <div class="contact__orb" aria-hidden="true"></div>
+          <p class="section-kicker"><span></span> Get in touch</p>
+          <h2 id="contact-title">Have an idea?<br /><span>Let’s talk.</span></h2>
+          <p class="contact__copy">Have a project in mind or want to connect? I’d be glad to hear from you.</p>
+          <a class="contact__button" href="mailto:marouane1touzani@gmail.com">Send me an email <span aria-hidden="true">↗</span></a>
+          <p class="contact__note">marouane1touzani@gmail.com</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#home" aria-label="MarouaneTzn back to top">Marouane<span>Tzn</span><i>.</i></a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+      </nav>
+      <p>© <span id="current-year">2026</span> Marouane Touzani</p>
+    </footer>
+  </body>
+</html>
